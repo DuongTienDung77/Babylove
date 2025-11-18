@@ -1,0 +1,5 @@
+{
+  "name": "BabyAI: Ultrasound to Newborn WEB",
+  "description": "An AI-powered application that transforms 3D ultrasound images into realistic newborn baby portraits using advanced generative models, allowing expecting parents to get a glimpse of their baby's face.",
+  "requestFramePermissions": []
+}
